@@ -6,6 +6,8 @@
 
 [Макет UI](https://github.com/moevm/mse1h2026-search/wiki/Макет-UI)
 
+[Методология сбора данных](https://github.com/moevm/mse1h2026-search/wiki/Методология-сбора-данных)
+
 [Методология проверки решений](https://github.com/moevm/mse1h2026-search/wiki/Методология-проверки-решений)
 
-[Методология сбора данных](https://github.com/moevm/mse1h2026-search/wiki/Методология-сбора-данных)
+
